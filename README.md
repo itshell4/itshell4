@@ -12,7 +12,7 @@
 - 🤖 Passionate about **Machine Learning** and **Data Science**
 - 🔍 Actively exploring real-world ML applications and open-source contributions
 - 💼 Open to **internships**, **collaborations**, and **opportunities**
-- 📫 Reach me at: **[your-email@example.com]**
+- 📫 Reach me at: **Rishabhdeshmukh429@gmail.com**
 
 ---
 
